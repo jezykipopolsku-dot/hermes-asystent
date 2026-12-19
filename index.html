@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes — asystent E.nauczyciel</title>
+<meta name="description" content="Hermes to prywatny asystent AI dla firmy E.nauczyciel. Działa na prywatnym serwerze, obsługiwany przez Telegram i aplikację desktopową.">
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --line:#2b3441; --txt:#e6edf3; --muted:#9aa7b4; --accent:#6ea8fe; }
+  * { box-sizing:border-box }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--txt); line-height:1.6 }
+  .wrap { max-width:820px; margin:0 auto; padding:56px 24px 80px }
+  .badge { display:inline-block; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid rgba(110,168,254,.35); border-radius:999px; padding:4px 12px; margin-bottom:20px }
+  h1 { font-size:clamp(30px,5vw,44px); line-height:1.15; margin:0 0 14px }
+  .lead { font-size:19px; color:var(--muted); margin:0 0 36px; max-width:620px }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:0 0 40px }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px 18px 16px }
+  .card h3 { margin:0 0 6px; font-size:16px }
+  .card p { margin:0; color:var(--muted); font-size:14.5px }
+  section { margin-top:34px }
+  h2 { font-size:22px; margin:0 0 10px }
+  p { margin:0 0 12px }
+  ul { margin:0 0 12px; padding-left:22px }
+  li { margin-bottom:6px }
+  a { color:var(--accent) }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between }
+  .pill { display:inline-block; background:rgba(110,168,254,.12); color:var(--accent); border-radius:8px; padding:2px 8px; font-size:13px; margin:0 4px 4px 0 }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">Aplikacja wewnętrzna · E.nauczyciel</div>
+  <h1>Hermes — asystent AI<br>dla E.nauczyciel</h1>
+  <p class="lead">Prywatny asystent, który pomaga prowadzić firmę E.nauczyciel: szuka informacji, pisze, planuje, przygotowuje materiały i porządkuje dane. Działa na prywatnym serwerze należącym do E.nauczyciel i jest dostępny przez Telegram oraz aplikację na komputerze.</p>
+
+  <div class="grid">
+    <div class="card"><h3>Działa 24/7</h3><p>Zadania wykonuje na własnym serwerze — nawet gdy komputer jest wyłączony.</p></div>
+    <div class="card"><h3>Z Twoją zgodą</h3><p>Dostęp do usług Google otrzymuje wyłącznie po zalogowaniu i zatwierdzeniu przez właściciela konta.</p></div>
+    <div class="card"><h3>Bez sprzedaży danych</h3><p>Dane służą tylko do wykonywania poleceń użytkownika. Nie są sprzedawane ani wykorzystywane do reklam.</p></div>
+  </div>
+
+  <section>
+    <h2>Do czego służy</h2>
+    <ul>
+      <li>przygotowywanie treści, dokumentów i materiałów marketingowych,</li>
+      <li>analiza i porządkowanie informacji o firmie, uczniach i lekcjach,</li>
+      <li>praca z Gmailem, Kalendarzem Google, Dyskiem, Arkuszami i Dokumentami Google,</li>
+      <li>przypomnienia i zadania w Google Tasks,</li>
+      <li>wyszukiwanie informacji w internecie i streszczanie stron.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Połączenie z kontem Google</h2>
+    <p>Aplikacja łączy się z kontem Google użytkownika za pomocą protokołu OAuth 2.0. Uprawnienia są przyznawane jednorazowo przez właściciela konta i mogą zostać w każdej chwili odebrane w ustawieniach konta Google („Bezpieczeństwo” → „Połączenia z kontem zewnętrznym”). Szczegóły opisuje <a href="polityka-prywatnosci.html">polityka prywatności</a>.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 E.nauczyciel — Wojciech Sadlik</span>
+    <span><a href="polityka-prywatnosci.html">Polityka prywatności</a> · <a href="https://www.e-nauczyciel.com">e-nauczyciel.com</a> · <a href="mailto:kontakt@e-nauczyciel.com">kontakt@e-nauczyciel.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
